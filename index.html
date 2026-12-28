@@ -52,10 +52,13 @@ h2{font-size:30px;letter-spacing:-.02em;color:var(--green-d);margin-bottom:8px}
 .group div{padding:18px 20px 22px}
 .group h3{font-size:20px;color:var(--green);margin-bottom:6px}
 .group p{color:var(--soft);font-size:15px}
-.group img{height:200px}
-.care{grid-template-columns:repeat(3,1fr)}
-.more{margin-top:28px}
-.more b{color:var(--green);margin-right:8px}
+.group img{height:170px}
+.group div{padding:16px}
+.group h3{font-size:18px}
+.care{grid-template-columns:repeat(4,1fr);gap:16px}
+.group.cta{display:flex;align-items:center;background:var(--green);text-align:center}
+.group.cta h3,.group.cta p{color:#fff}
+.group.cta .btn{margin-top:16px;background:#fff}
 .note{margin-top:8px;font-size:14px;color:var(--soft)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none}
 .grid li{border-top:2px solid var(--green);padding-top:14px}
@@ -64,7 +67,7 @@ h2{font-size:30px;letter-spacing:-.02em;color:var(--green-d);margin-bottom:8px}
 #method .sub,#first .sub{margin-bottom:28px}
 .notice{margin-top:24px;display:flex;flex-wrap:wrap;gap:4px 16px;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:15px}
 .notice b{color:var(--gold);width:100%}
-@media(max-width:1000px){.care,.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:1000px){.care{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr 1fr}}
 .doctor{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px}
 .quote{font-size:23px;font-weight:700;color:var(--green);line-height:1.6}
 .career h3{font-size:17px;color:var(--gold);border-bottom:2px solid var(--green);padding-bottom:8px}
@@ -88,7 +91,12 @@ footer .links a{padding:10px 0;text-decoration:underline;text-underline-offset:4
  .hero,.care,.doctor,.two{grid-template-columns:1fr;gap:28px}
  .hero{padding:36px 0}
  section{padding:48px 0}
- .care,.grid{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr}
+ .care{grid-template-columns:1fr 1fr;gap:12px}
+ .group img{height:110px}
+ .group div{padding:12px}
+ .group h3{font-size:16px}
+ .group p{font-size:14px}
  h2{font-size:26px}
  .hero .actions{display:none}
  body{padding-bottom:76px}
@@ -125,14 +133,19 @@ footer .links a{padding:10px 0;text-decoration:underline;text-underline-offset:4
  <h2>이런 불편을 진료합니다</h2>
  <p class="sub">충분히 듣고 진찰한 뒤, 상태에 맞는 치료를 설명해 드립니다.</p>
  <div class="care">
-<article class="group"><img src="https://kslee7609-prog.github.io/home/care-acupuncture.jpg" alt="등에 침을 놓는 모습"><div><h3>통증·추나</h3><p>목, 허리, 어깨, 무릎의 통증과 움직임 불편을 살핍니다.</p></div></article>
-<article class="group"><img src="https://kslee7609-prog.github.io/home/care-accident.jpg" alt="교통사고 후유증 진료"><div><h3>교통사고 후유증</h3><p>사고 뒤에 남은 통증을 진료합니다. 자동차보험 적용을 상담합니다.</p></div></article>
-<article class="group"><img src="https://kslee7609-prog.github.io/home/care-herb.jpg" alt="한약재와 탕약"><div><h3>한약·보약</h3><p>체질과 증상을 살펴 성인과 소아에게 맞춰 처방합니다.</p></div></article>
-<article class="group"><img src="https://kslee7609-prog.github.io/home/gongjindan.jpg" alt="공진단과 경옥고"><div><h3>공진단·경옥고</h3><p>몸 상태를 확인한 뒤 종류와 드시는 방법을 안내합니다.</p></div></article>
-<article class="group"><img src="https://kslee7609-prog.github.io/home/care-diet.jpg" alt="채소 위주의 식단"><div><h3>체질 다이어트</h3><p>체질과 생활 습관을 고려해 감량을 상담합니다.</p></div></article>
-<article class="group"><img src="https://kslee7609-prog.github.io/home/care-growth.jpg" alt="벽에 키를 재는 아이"><div><h3>소아 성장</h3><p>아이의 성장 상태와 생활 습관을 함께 점검합니다.</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-herb.jpg" alt="한약재와 탕약"><div><h3>한약</h3><p>체질과 증상에 맞춘 한약 처방</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-accident.jpg" alt="교통사고 후유증 진료"><div><h3>교통사고 후유증</h3><p>자동차보험 적용, 통증과 후유증 관리</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-acupuncture.jpg" alt="등에 침을 놓는 모습"><div><h3>도침·약침·추나요법</h3><p>목, 허리, 어깨, 무릎의 통증 치료</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-diet.jpg" alt="채소 위주의 식단"><div><h3>체질 다이어트</h3><p>체질과 생활 습관을 고려한 감량 상담</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-tonic.jpg" alt="보약"><div><h3>성인·소아 보약</h3><p>연령과 몸 상태에 맞춘 보약</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/gongjindan.jpg" alt="공진단"><div><h3>공진단·경옥고</h3><p>종류와 드시는 방법 상담</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-rhinitis.jpg" alt="비염·알레르기 진료"><div><h3>비염·알레르기</h3><p>코막힘, 재채기 등 증상 관리</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-growth.jpg" alt="벽에 키를 재는 아이"><div><h3>소아 성장·키</h3><p>성장 상태와 생활 습관 점검</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-women.jpg" alt="여성 건강 진료"><div><h3>여성질환·생리통·갱년기</h3><p>생리 불편과 갱년기 증상 상담</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-digest.jpg" alt="소화기 진료"><div><h3>소화기·위장</h3><p>소화불량, 속쓰림, 잦은 체기</p></div></article>
+<article class="group"><img src="https://kslee7609-prog.github.io/home/care-sleep.jpg" alt="수면과 휴식"><div><h3>불면·만성피로·스트레스</h3><p>수면과 피로 상태 상담</p></div></article>
+<article class="group cta"><div><h3>어떤 진료가 맞을지 궁금하세요?</h3><p>전화로 편하게 물어보세요.</p><a class="btn" href="tel:063-283-9997">전화 문의</a></div></article>
  </div>
- <p class="more"><b>그 밖의 진료</b> 비염·알레르기 · 여성질환·생리통·갱년기 · 소화기·위장 · 불면·만성피로·스트레스</p>
  <p class="note">진료과목 사진은 이해를 돕기 위한 이미지입니다.</p>
 </div></section>
 
